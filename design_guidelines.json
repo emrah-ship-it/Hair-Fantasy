@@ -1,0 +1,148 @@
+{
+  "project_name": "Hair Fantasy",
+  "app_type": "marketing_site",
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury)",
+  "emotional_tone": "Elegant, Professional, Luxurious, Exclusive",
+  "typography": {
+    "heading_font": "Cormorant Garamond, serif",
+    "body_font": "Outfit, sans-serif",
+    "notes": "Use tracking-tight for large headings. Elegant serif for class and exclusivity. Clean geometric sans for legibility in body and prices."
+  },
+  "colors": {
+    "background_base": "#0A0908",
+    "background_surface": "#141311",
+    "primary_accent": "#C5A059",
+    "primary_accent_hover": "#DBC186",
+    "text_primary": "#F4F0EA",
+    "text_muted": "#A39F98",
+    "border_subtle": "rgba(197, 160, 89, 0.2)",
+    "rules": "High contrast. Deep blacks, warm grey tones, and soft champagne/gold accents. No bright flat white. Text should be off-white/champagne."
+  },
+  "layout_and_spacing": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 md:py-32",
+    "grid_strategy": "Asymmetric bento grids for features, generous breathing room. Use max-w-7xl for main containers.",
+    "border_radius": "rounded-none or rounded-sm for a sharper, more editorial high-end look."
+  },
+  "surfaces_and_effects": {
+    "header": "Crystal Glassmorphism (bg-black/60, backdrop-blur-xl, border-b border-white/10).",
+    "cards": "Flat background (bg-[#141311]) with 1px subtle border (border-white/5). Slight gold glow on hover for interactive elements.",
+    "hero_overlay": "Gradient overlay from black/70 via black/40 to transparent to let the high-quality interior shine but keep text readable."
+  },
+  "components": {
+    "buttons": "Primary CTA must be solid Gold (#C5A059) with dark text. Sharp corners or very subtle radius. Secondary CTAs are outline with gold border.",
+    "icons": "lucide-react with thin stroke (strokeWidth={1.5}) to match the elegant serif font.",
+    "map": "Embed Google Maps iframe using grayscale or dark mode map styles if possible, or standard embed filtered via CSS (e.g., filter: invert(90%) hue-rotate(180deg)).",
+    "price_list": "Classic dotted leader or clean flex justify-between layout for services and prices. Very readable, tabular-nums."
+  },
+  "sections": [
+    {
+      "name": "Navigation",
+      "features": [
+        "Logo (Text: Hair Fantasy, serif font)",
+        "Links (Leistungen, Warum wir, Kontakt)",
+        "CTA Button (tel: +49 177 5444767)"
+      ]
+    },
+    {
+      "name": "Hero",
+      "content": {
+        "heading": "Hair Fantasy – Friseur in Köln-Nippes",
+        "subheading": "Professionelle Haarschnitte, moderne Farbtechniken & Styling für Damen und Herren.",
+        "cta": "Jetzt Termin vereinbaren (tel:+49 177 5444767)",
+        "address": "Neusser Str. 193, 50733 Köln"
+      },
+      "image": "https://images.pexels.com/photos/7195803/pexels-photo-7195803.jpeg",
+      "layout": "Large background image with gradient overlay. Content aligned left or center with elegant serif typography."
+    },
+    {
+      "name": "Leistungen (Services)",
+      "content": {
+        "heading": "Unsere Leistungen & Preise",
+        "categories": [
+          "Damenhaarschnitt",
+          "Herrenhaarschnitt",
+          "Kinderhaarschnitt",
+          "Färben & Tönung",
+          "Strähnen / Balayage",
+          "Styling & Föhnen",
+          "Augenbrauen & Pflege",
+          "Hochsteckfrisuren"
+        ],
+        "note": "Include example dummy prices (e.g. ab 25€, ab 65€). Format as a high-end restaurant menu."
+      },
+      "image": "https://images.unsplash.com/photo-1605980766335-d3a41c7332a1",
+      "layout": "Split layout: Sticky image on one side (e.g. blonde balayage back), scrolling price list on the other. Or text-heavy columns."
+    },
+    {
+      "name": "Warum wir? (Features)",
+      "content": {
+        "heading": "Warum Hair Fantasy?",
+        "items": [
+          "Moderne Styles",
+          "Individuelle Beratung",
+          "Professionelle Produkte",
+          "Freundliches Team",
+          "Zentrale Lage"
+        ]
+      },
+      "image": "https://images.pexels.com/photos/10318038/pexels-photo-10318038.jpeg",
+      "layout": "Bento Grid (Mode A: The Tetris Grid). Asymmetric layout combining images and dark feature cards with gold icons."
+    },
+    {
+      "name": "Öffnungszeiten & Kontakt",
+      "content": {
+        "heading": "Besuchen Sie uns",
+        "hours": "Mo-Fr: 09:00 - 19:00, Sa: 09:00 - 18:00, So: Geschlossen",
+        "contact": "Neusser Str. 193, 50733 Köln | Tel: +49 177 5444767",
+        "map_embed": "Google Maps iframe pointing to 'Neusser Str. 193, 50733 Köln'"
+      },
+      "layout": "Two columns: left column dark card with hours and contact details, right column full-height Google Maps embed (with CSS dark filter)."
+    },
+    {
+      "name": "Footer",
+      "content": [
+        "Impressum",
+        "Datenschutz",
+        "Copyright © 2026 Hair Fantasy"
+      ],
+      "layout": "Minimalist, py-20, muted text, small font."
+    }
+  ],
+  "media": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.pexels.com/photos/7195803/pexels-photo-7195803.jpeg",
+        "description": "Dark luxury salon interior. Used as full-screen background for the hero section."
+      },
+      {
+        "category": "service_highlight_balayage",
+        "url": "https://images.unsplash.com/photo-1605980766335-d3a41c7332a1",
+        "description": "Woman with blonde balayage hair seen from back. Used in the Leistungen (Services) section."
+      },
+      {
+        "category": "feature_stylist_cutting",
+        "url": "https://images.pexels.com/photos/10318038/pexels-photo-10318038.jpeg",
+        "description": "Hairdresser styling client's hair in a chic salon. Used in the 'Warum wir?' bento grid."
+      },
+      {
+        "category": "feature_barber_men",
+        "url": "https://images.pexels.com/photos/5509059/pexels-photo-5509059.jpeg",
+        "description": "Barber cutting men's hair with trimmer. Optional: Use in services or features grid."
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "This is a Single-Page Application (Marketing Site) built with React and Tailwind CSS. All sections should exist on the same page.",
+    "Use standard semantic HTML elements combined with Tailwind utility classes. Do NOT over-rely on complex Shadcn components for standard layout areas; use pure HTML/Tailwind for artistic asymmetry.",
+    "Adhere strictly to the color palette: Deep dark backgrounds (#0A0908), gold accents (#C5A059), and muted off-white text. Never use pure white or generic blue.",
+    "The Hero section must have a gradient overlay on the background image to ensure text is perfectly legible.",
+    "For the 'tel:' links, use native HTML <a href='tel:+491775444767'>.",
+    "All interactive elements MUST have a 'data-testid' attribute (e.g., data-testid='hero-call-button').",
+    "For Google Maps, use a standard iframe embed pointing to 'Neusser Str. 193, 50733 Köln' and apply a CSS filter like 'filter: grayscale(100%) invert(92%) contrast(83%)' to match the dark luxury theme.",
+    "Ensure generous spacing: use py-24 or py-32 for section padding.",
+    "Typography: Use 'Cormorant Garamond' (or similar elegant serif like Playfair Display) for headings, and 'Outfit' (or Inter) for body text. Load these from Google Fonts in the index.html or global css."
+  ]
+}
