@@ -29,7 +29,7 @@ const FEATURES = [
 ];
 
 const FEATURE_IMAGE =
-  "https://images.pexels.com/photos/10318038/pexels-photo-10318038.jpeg";
+  "https://images.pexels.com/photos/5509059/pexels-photo-5509059.jpeg?auto=compress&cs=tinysrgb&w=1400";
 
 export const Features = () => {
   return (
@@ -62,7 +62,7 @@ export const Features = () => {
           >
             <img
               src={FEATURE_IMAGE}
-              alt="Stylist im Salon"
+              alt="Barber bei der Arbeit"
               className="absolute inset-0 w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />

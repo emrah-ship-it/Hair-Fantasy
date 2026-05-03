@@ -1,16 +1,16 @@
 const SERVICES = [
-  { name: "Damenhaarschnitt", desc: "Schnitt, Waschen & Föhnen", price: "ab 38 €" },
-  { name: "Herrenhaarschnitt", desc: "Klassisch oder modern", price: "ab 22 €" },
-  { name: "Kinderhaarschnitt", desc: "Bis 12 Jahre", price: "ab 15 €" },
-  { name: "Färben & Tönung", desc: "Ansatz oder komplett", price: "ab 45 €" },
-  { name: "Strähnen / Balayage", desc: "Highlights, Babylights, Balayage", price: "ab 75 €" },
-  { name: "Styling & Föhnen", desc: "Für jeden Anlass", price: "ab 25 €" },
-  { name: "Augenbrauen & Pflege", desc: "Zupfen & in Form bringen", price: "ab 10 €" },
-  { name: "Hochsteckfrisuren", desc: "Hochzeit, Gala, Events", price: "ab 65 €" },
+  { name: "Damenhaarschnitt", desc: "Schnitt, Waschen & Föhnen" },
+  { name: "Herrenhaarschnitt", desc: "Klassisch oder modern" },
+  { name: "Kinderhaarschnitt", desc: "Bis 12 Jahre" },
+  { name: "Färben & Tönung", desc: "Ansatz oder komplett" },
+  { name: "Strähnen / Balayage", desc: "Highlights, Babylights, Balayage" },
+  { name: "Styling & Föhnen", desc: "Für jeden Anlass" },
+  { name: "Augenbrauen & Pflege", desc: "Zupfen & in Form bringen" },
+  { name: "Hochsteckfrisuren", desc: "Hochzeit, Gala, Events" },
 ];
 
 const SERVICE_IMAGE =
-  "https://images.unsplash.com/photo-1605980766335-d3a41c7332a1?auto=format&fit=crop&w=1400&q=80";
+  "https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=1400";
 
 export const Services = () => {
   return (
@@ -29,11 +29,11 @@ export const Services = () => {
               data-testid="services-heading"
               className="font-serif-display text-4xl md:text-5xl lg:text-6xl text-[#F4F0EA] leading-tight"
             >
-              Unsere Leistungen <span className="italic text-gold">& Preise</span>
+              Unsere <span className="italic text-gold">Leistungen</span>
             </h2>
             <p className="text-[#A39F98] mt-6 max-w-2xl">
               Eine sorgfältig kuratierte Auswahl an Behandlungen — abgestimmt
-              auf Ihren persönlichen Stil. Endpreise nach individueller Beratung.
+              auf Ihren persönlichen Stil. Preise nach individueller Beratung.
             </p>
           </div>
         </div>
@@ -44,7 +44,7 @@ export const Services = () => {
             <div className="relative overflow-hidden">
               <img
                 src={SERVICE_IMAGE}
-                alt="Balayage Highlights"
+                alt="Barber bei der Arbeit"
                 className="w-full h-[460px] lg:h-[640px] object-cover"
                 data-testid="services-image"
               />
@@ -52,13 +52,13 @@ export const Services = () => {
               <div className="absolute bottom-6 left-6 right-6">
                 <p className="eyebrow">Signature</p>
                 <p className="font-serif-display text-2xl text-[#F4F0EA] mt-1">
-                  Balayage & Farbe
+                  Präziser Barber-Cut
                 </p>
               </div>
             </div>
           </div>
 
-          {/* Price list */}
+          {/* Services list */}
           <div className="lg:col-span-7">
             <ul className="divide-y divide-white/5" data-testid="services-list">
               {SERVICES.map((s, idx) => (
@@ -67,23 +67,18 @@ export const Services = () => {
                   data-testid={`service-item-${idx}`}
                   className="py-6 group"
                 >
-                  <div className="price-row">
-                    <div>
-                      <p className="font-serif-display text-2xl md:text-3xl text-[#F4F0EA] group-hover:text-gold transition-colors">
-                        {s.name}
-                      </p>
-                      <p className="text-sm text-[#A39F98] mt-1">{s.desc}</p>
-                    </div>
-                    <span className="leader" />
-                    <span className="font-serif-display text-xl md:text-2xl text-gold tabular whitespace-nowrap">
-                      {s.price}
-                    </span>
+                  <div>
+                    <p className="font-serif-display text-2xl md:text-3xl text-[#F4F0EA] group-hover:text-gold transition-colors">
+                      {s.name}
+                    </p>
+                    <p className="text-sm text-[#A39F98] mt-1">{s.desc}</p>
                   </div>
                 </li>
               ))}
             </ul>
             <p className="text-xs text-[#A39F98] mt-8 italic">
-              * Beispielpreise. Endpreis abhängig von Haarlänge, Aufwand und individuellen Wünschen.
+              Endpreis abhängig von Haarlänge, Aufwand und individuellen Wünschen.
+              Sprechen Sie uns an — wir beraten Sie gerne persönlich.
             </p>
           </div>
         </div>
