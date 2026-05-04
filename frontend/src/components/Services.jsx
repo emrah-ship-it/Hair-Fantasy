@@ -1,12 +1,19 @@
 const SERVICES = [
-  { name: "Damenhaarschnitt", desc: "Schnitt, Waschen & Föhnen" },
-  { name: "Herrenhaarschnitt", desc: "Klassisch oder modern" },
-  { name: "Kinderhaarschnitt", desc: "Bis 12 Jahre" },
-  { name: "Färben & Tönung", desc: "Ansatz oder komplett" },
-  { name: "Strähnen / Balayage", desc: "Highlights, Babylights, Balayage" },
-  { name: "Styling & Föhnen", desc: "Für jeden Anlass" },
-  { name: "Augenbrauen & Pflege", desc: "Zupfen & in Form bringen" },
-  { name: "Hochsteckfrisuren", desc: "Hochzeit, Gala, Events" },
+  { name: "Schneiden (trocken)", desc: "Klassischer Trockenschnitt", price: "18 €" },
+  { name: "Schneiden, Waschen & Stylen", desc: "Komplettpaket inkl. Styling", price: "23 €" },
+  { name: "Extra: Seiten glatt rasieren", desc: "Saubere Konturen", price: "5 €" },
+  { name: "Nass- oder Maschinenrasur", desc: "Klassisch nass oder mit Maschine", price: "16 €" },
+  { name: "Nassrasur mit Übergang", desc: "Inkl. fließender Übergang", price: "16 €" },
+  { name: "Maschinenschnitt", desc: "Komplett mit Maschine", price: "16 €" },
+  { name: "Maschinenschnitt mit Übergang", desc: "Mit fließendem Übergang", price: "18 €" },
+  { name: "Kinder", desc: "Unter 14 Jahren (bis 2012)", price: "16 €" },
+  { name: "Augenbrauen zupfen (Faden)", desc: "Präzise mit Fadentechnik", price: "12 €" },
+  { name: "Haare glätten", desc: "Keratin-Behandlung", price: "ab 40 €" },
+  { name: "Bart glätten", desc: "Pflege & Form", price: "ab 20 €" },
+  { name: "Haare färben", desc: "Komplett oder Ansatz", price: "ab 40 €" },
+  { name: "Bart färben", desc: "Bartfarbe nach Wunsch", price: "ab 20 €" },
+  { name: "Heißwachs (Agda)", desc: "Haarentfernung", price: "ab 10 €" },
+  { name: "Konturen / Föhnen / Waschen", desc: "Einzelleistungen", price: "ab 8 €" },
 ];
 
 const SERVICE_IMAGE =
@@ -29,11 +36,11 @@ export const Services = () => {
               data-testid="services-heading"
               className="font-serif-display text-4xl md:text-5xl lg:text-6xl text-[#F4F0EA] leading-tight"
             >
-              Unsere <span className="italic text-gold">Leistungen</span>
+              Unsere Leistungen <span className="italic text-gold">& Preise</span>
             </h2>
             <p className="text-[#A39F98] mt-6 max-w-2xl">
-              Eine sorgfältig kuratierte Auswahl an Behandlungen — abgestimmt
-              auf Ihren persönlichen Stil. Preise nach individueller Beratung.
+              Faire, transparente Preise — abgestimmt auf Ihren persönlichen Stil.
+              Sprechen Sie uns an, wir beraten Sie gerne.
             </p>
           </div>
         </div>
@@ -58,27 +65,32 @@ export const Services = () => {
             </div>
           </div>
 
-          {/* Services list */}
+          {/* Price list */}
           <div className="lg:col-span-7">
             <ul className="divide-y divide-white/5" data-testid="services-list">
               {SERVICES.map((s, idx) => (
                 <li
                   key={s.name}
                   data-testid={`service-item-${idx}`}
-                  className="py-6 group"
+                  className="py-5 group"
                 >
-                  <div>
-                    <p className="font-serif-display text-2xl md:text-3xl text-[#F4F0EA] group-hover:text-gold transition-colors">
-                      {s.name}
-                    </p>
-                    <p className="text-sm text-[#A39F98] mt-1">{s.desc}</p>
+                  <div className="price-row">
+                    <div className="min-w-0">
+                      <p className="font-serif-display text-xl md:text-2xl text-[#F4F0EA] group-hover:text-gold transition-colors">
+                        {s.name}
+                      </p>
+                      <p className="text-sm text-[#A39F98] mt-1">{s.desc}</p>
+                    </div>
+                    <span className="leader" />
+                    <span className="font-serif-display text-lg md:text-xl text-gold tabular whitespace-nowrap">
+                      {s.price}
+                    </span>
                   </div>
                 </li>
               ))}
             </ul>
             <p className="text-xs text-[#A39F98] mt-8 italic">
-              Endpreis abhängig von Haarlänge, Aufwand und individuellen Wünschen.
-              Sprechen Sie uns an — wir beraten Sie gerne persönlich.
+              Preise inkl. MwSt. Endpreis abhängig von Haarlänge und Aufwand.
             </p>
           </div>
         </div>
